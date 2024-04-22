@@ -1,5 +1,8 @@
 # GetClassSchedule-PythonScript
 
+## 系统介绍
+- 采用python开发，使用selenium、email等第三方库实现具有自动提醒课程功能
+
 ## 背景简介
 - 由于课表会被教师更新，学生的课表不能及时同步，对同学造成困扰
 
