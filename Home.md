@@ -19,7 +19,7 @@
 > - 功能模块全部放在package这个软件包中
 > - 所有产生的数据文件，如html、excel等都存放至data目录下
 1. `get_html`模块
-   - 使用`get_html`函数实现网页源代码的获取，并返回文件路径
+   - 使用`get_html`函数实现网页源代码的获取
 2. `parse_table`模块
    - 使用`parse_table`函数实现对html文件的解析，获取关键内容
 3. `sava_data`模块
